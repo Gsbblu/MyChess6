@@ -1,9 +1,9 @@
 {
   "format": "MyChess cloud library",
   "version": 2,
-  "revision": "47b4e3991189cb03ba19af8fb483efa8580e4eaacfe8b34edbc1cb45614433c3",
+  "revision": "6dd821d03329dc6960c1f6332a5d46786b5f3c7909911ac15f653122d4d35bcf",
   "lastSeenGameUrl": "https://www.chess.com/game/live/187862075762",
-  "backfillArchiveUrl": "https://api.chess.com/pub/player/gab0bu/games/2026/11",
+  "backfillArchiveUrl": "https://api.chess.com/pub/player/gab0bu/games/2026/10",
   "backfillComplete": true,
   "pendingInArchive": 0,
   "gameCount": 441,
