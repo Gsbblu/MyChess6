@@ -1,12 +1,12 @@
 {
   "format": "MyChess cloud library",
   "version": 2,
-  "revision": "acd9c2105d7396aee21122ad2b97eb3d19b0dbccfc69c6e559defe65b64d5f16",
+  "revision": "47b4e3991189cb03ba19af8fb483efa8580e4eaacfe8b34edbc1cb45614433c3",
   "lastSeenGameUrl": "https://www.chess.com/game/live/187862075762",
   "backfillArchiveUrl": "https://api.chess.com/pub/player/gab0bu/games/2026/11",
   "backfillComplete": true,
-  "pendingInArchive": 1,
-  "gameCount": 440,
+  "pendingInArchive": 0,
+  "gameCount": 441,
   "shards": [
     {
       "path": "games-00.json",
@@ -484,9 +484,9 @@
     },
     {
       "path": "games-b.json",
-      "gameCount": 24,
-      "bytes": 4070459,
-      "sha256": "379c3a15a0535951cb297fdfbf74e95f1b6690a69ca1aad269ff7df8cc256d87"
+      "gameCount": 25,
+      "bytes": 4448880,
+      "sha256": "af80afeea8d57f4c5a0d9413a2dc6cc9bff434c2668ae1da0a17650afc923f6a"
     },
     {
       "path": "games-c0.json",
