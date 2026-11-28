@@ -1,12 +1,12 @@
 {
   "format": "MyChess cloud library",
   "version": 2,
-  "revision": "c323730772b1af993673e47835d7267d937e0ec962452d941af338ff02c7cbd1",
+  "revision": "81c3f8175c93408b7fc06c3edf46a67060bc350902bfc8fb2cd55345bf8032bb",
   "lastSeenGameUrl": "https://www.chess.com/game/live/187862075762",
   "backfillArchiveUrl": "",
   "backfillComplete": true,
-  "pendingInArchive": 0,
-  "gameCount": 435,
+  "pendingInArchive": 1,
+  "gameCount": 440,
   "shards": [
     {
       "path": "games-00.json",
@@ -43,6 +43,12 @@
       "gameCount": 1,
       "bytes": 185384,
       "sha256": "d9c96ce9f6f23e68872cae1d15258ba57e6859a820494599925275bd5c4b5f8c"
+    },
+    {
+      "path": "games-07.json",
+      "gameCount": 1,
+      "bytes": 135680,
+      "sha256": "00829d36b28208ae4b3f2cc7b36ecb0f70631ff8cdae523515848855c42db29c"
     },
     {
       "path": "games-08.json",
@@ -94,9 +100,9 @@
     },
     {
       "path": "games-10.json",
-      "gameCount": 1,
-      "bytes": 166111,
-      "sha256": "8c070015294405dc6b331b181e0ca6a1d0dbbf5d99b12f7a78b8ffbaa81238da"
+      "gameCount": 2,
+      "bytes": 295680,
+      "sha256": "fdd75fe2d303a9fdfacab0bd2ae6a6a47138bd0c8865032deb432b770bc8c6da"
     },
     {
       "path": "games-11.json",
@@ -256,15 +262,15 @@
     },
     {
       "path": "games-3.json",
-      "gameCount": 27,
-      "bytes": 3421499,
-      "sha256": "244e4d168452b1abd05a50e3e712b5d1e155559f9c82d1e62a5333671948f66e"
+      "gameCount": 28,
+      "bytes": 3644047,
+      "sha256": "3f5ff5225e9c08b789aa5d1383ba063480e12d40803b7d7d615309c76062388f"
     },
     {
       "path": "games-4.json",
-      "gameCount": 22,
-      "bytes": 2970984,
-      "sha256": "00cb06df80aa64c17d8b7bfc04598f4c1d962f5e62cf006d75cda11e7c150648"
+      "gameCount": 23,
+      "bytes": 3088209,
+      "sha256": "2591270dfa70325cb8101640b12a757e9574ee22809fd6dc14b8e4a841131481"
     },
     {
       "path": "games-51.json",
@@ -472,9 +478,9 @@
     },
     {
       "path": "games-a.json",
-      "gameCount": 27,
-      "bytes": 4312262,
-      "sha256": "98374b59e93dd0c42670906149bcd126e13c9f0b8ec1fb83abfdf0c9c12732aa"
+      "gameCount": 28,
+      "bytes": 4539698,
+      "sha256": "9fabeecd08fef888977e2682055475ff90ee73d7da91518b40ff4437030429ed"
     },
     {
       "path": "games-b.json",
