@@ -24,6 +24,7 @@ BATCH_SIZE = 5
 MIN_ARCHIVE_YEAR = 2026
 MAX_RUN_SECONDS = 5 * 60 * 60 + 30 * 60
 MIN_BATCH_WINDOW_SECONDS = 30 * 60
+CHESS_COM_USER_AGENT = "Gabe's Chess cloud analysis/1.0 (contact: https://github.com/Gsbblu)"
 ARCHIVE_FINISHED = """url => window.MyChess6Cloud?.archiveUrl === url &&
   ['done', 'error'].includes(window.MyChess6Cloud?.archiveState)"""
 
@@ -194,8 +195,11 @@ def main() -> None:
     try:
         with sync_playwright() as playwright:
             browser = playwright.chromium.launch()
+            context = None
             try:
-                page = browser.new_page()
+                # Chess.com asks API clients to identify themselves and provide contact information.
+                context = browser.new_context(user_agent=CHESS_COM_USER_AGENT)
+                page = context.new_page()
                 page.add_init_script("""
                   localStorage.setItem('mychess6-auto-chesscom', 'on');
                   window.__MyChess6ScanAllArchives = true;
@@ -341,6 +345,8 @@ def main() -> None:
                 print(f"Lote salvo: {max(0, len(records) - len(previous_ids))} análise(s) nova(s); "
                       f"{len(records)} no total; retropreenchimento {'concluído' if backfill_complete else 'em andamento'}.")
             finally:
+                if context is not None:
+                    context.close()
                 browser.close()
     finally:
         server.shutdown()
