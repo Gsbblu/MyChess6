@@ -1,12 +1,12 @@
 {
   "format": "MyChess cloud library",
   "version": 2,
-  "revision": "098805ca23d32822eec7586404b2c1192fa6d77b4b19e296953fbdcfa20c30da",
+  "revision": "03c94760d8885d375a42ca4eddb996ef72adb973ddfaa2e5222c64801455fdd0",
   "lastSeenGameUrl": "https://www.chess.com/game/live/187862075762",
   "backfillArchiveUrl": "https://api.chess.com/pub/player/gab0bu/games/2026/12",
   "backfillComplete": true,
-  "pendingInArchive": 22,
-  "gameCount": 455,
+  "pendingInArchive": 17,
+  "gameCount": 460,
   "shards": [
     {
       "path": "games-00.json",
@@ -136,9 +136,9 @@
     },
     {
       "path": "games-17.json",
-      "gameCount": 2,
-      "bytes": 610731,
-      "sha256": "2f57214acc6e70e36847e987168e3da1f3930b276f7f3f458dcab4ade4af9bad"
+      "gameCount": 3,
+      "bytes": 932450,
+      "sha256": "5a9218918fdf9aea2e7b41db876a7829df06d585229eb5f52410a1f73ef36fdf"
     },
     {
       "path": "games-18.json",
@@ -370,9 +370,9 @@
     },
     {
       "path": "games-7.json",
-      "gameCount": 19,
-      "bytes": 3087872,
-      "sha256": "187f59672f20d6fcab3334dfa0e41f4ca78d7b8df1b93e97400a82b04a623c2c"
+      "gameCount": 20,
+      "bytes": 3230153,
+      "sha256": "691262eb432f7482b98fd7fee07baa7edaa5ec2aa3df1e4a442854fc71edfca8"
     },
     {
       "path": "games-80.json",
@@ -484,9 +484,9 @@
     },
     {
       "path": "games-b.json",
-      "gameCount": 25,
-      "bytes": 4448880,
-      "sha256": "af80afeea8d57f4c5a0d9413a2dc6cc9bff434c2668ae1da0a17650afc923f6a"
+      "gameCount": 26,
+      "bytes": 4545939,
+      "sha256": "9695dc6000866cd65dbb18ad17da672ade851f076515a716b727f668427d4945"
     },
     {
       "path": "games-c0.json",
@@ -567,10 +567,82 @@
       "sha256": "85f8f51d40970955565dbeaf42e4486576b7d747269d8ad90dfa0cd29e3abaf4"
     },
     {
-      "path": "games-d.json",
-      "gameCount": 28,
-      "bytes": 4812043,
-      "sha256": "914431cf58c2296f8ed128e18e7a6c1638bde9fff833e89efe32dc0c5c2773e1"
+      "path": "games-d0.json",
+      "gameCount": 1,
+      "bytes": 271845,
+      "sha256": "e8e83b33970dfac3b98a257169dd94745559ac4116aae80d5631dd57392f490a"
+    },
+    {
+      "path": "games-d1.json",
+      "gameCount": 1,
+      "bytes": 35768,
+      "sha256": "39f5e098bc2ef19afafcc00be7eefa38850a934e629a841b97231721e37445fc"
+    },
+    {
+      "path": "games-d2.json",
+      "gameCount": 1,
+      "bytes": 312968,
+      "sha256": "275e56f56d913ac8632ececc3fc46007c24f79a7f23cff41cbe533a33f9747cb"
+    },
+    {
+      "path": "games-d4.json",
+      "gameCount": 1,
+      "bytes": 199159,
+      "sha256": "3e6b31d7882c100da9ec1f2265e17e04677306255ed2f4b2c369fc50432c7b59"
+    },
+    {
+      "path": "games-d6.json",
+      "gameCount": 1,
+      "bytes": 48517,
+      "sha256": "ef3a7bc657345ae4580069f3d17167630eb360eae0cc63bbda22003c571b36fc"
+    },
+    {
+      "path": "games-d7.json",
+      "gameCount": 3,
+      "bytes": 684912,
+      "sha256": "44e09d609b1260a73287bdeee671797b59690fa7430215c089cf518ec10605f0"
+    },
+    {
+      "path": "games-d8.json",
+      "gameCount": 4,
+      "bytes": 678154,
+      "sha256": "2712505b8318c6510dae744846d0e894472f23237b34d8700cb248e94ec57857"
+    },
+    {
+      "path": "games-d9.json",
+      "gameCount": 7,
+      "bytes": 1406281,
+      "sha256": "7b10a8790b721006d6dad3cd63c55e50d042046e985c356864766ebbc0748c7e"
+    },
+    {
+      "path": "games-da.json",
+      "gameCount": 2,
+      "bytes": 361685,
+      "sha256": "9acb11d4e5074eaaff74b13df7cfd49fdfeffa9a1561987cd8a630ab99d8b5fc"
+    },
+    {
+      "path": "games-dc.json",
+      "gameCount": 2,
+      "bytes": 180960,
+      "sha256": "485291b9806270c0edfd1831080d2795aa88a0e1bc8219b599422d2b57682669"
+    },
+    {
+      "path": "games-dd.json",
+      "gameCount": 2,
+      "bytes": 461671,
+      "sha256": "6aaae77d795f8b8d6ce1374c604c481b47e57ab84f95c302dca000ed2a900b20"
+    },
+    {
+      "path": "games-de.json",
+      "gameCount": 3,
+      "bytes": 505582,
+      "sha256": "c1964fe1823b416bda7ce40fa091fb9e97a6a826abdf62366cd9f17a06c7b111"
+    },
+    {
+      "path": "games-df.json",
+      "gameCount": 1,
+      "bytes": 178246,
+      "sha256": "8b8a65f6ea32b5bc3ccda2dad2cc0cc774b572239c39e64fd7e7946e230c7bdd"
     },
     {
       "path": "games-e0.json",
@@ -634,9 +706,9 @@
     },
     {
       "path": "games-eb.json",
-      "gameCount": 2,
-      "bytes": 842407,
-      "sha256": "28060dd00d917fb590ae36c09624a79c54cf250269bcd5c9c7f150ca02c8bf85"
+      "gameCount": 3,
+      "bytes": 1268716,
+      "sha256": "c0d9720887dc110f0b26cce9e09063cfb69e94d32de80d08729edec951eeab52"
     },
     {
       "path": "games-ec.json",
