@@ -203,18 +203,29 @@ def main() -> None:
                 """)
                 page.goto(url, wait_until="load", timeout=60_000)
 
-                options = page.locator("#chesscom-month option").evaluate_all(
-                    r"items => items.map(item => item.value).filter(value => /^https:\/\/api\.chess\.com\/pub\/player\/[^/]+\/games\/\d{4}\/\d{2}$/.test(value))")
+                archive_pattern = r"/^https:\/\/api\.chess\.com\/pub\/player\/[^/]+\/games\/(\d{4})\/(\d{2})$/"
+                archive_urls = page.locator("#chesscom-month option").evaluate_all(
+                    f"items => items.map(item => item.value).filter(value => {archive_pattern}.test(value))")
+                options = archive_urls
                 if not options:
                     page.wait_for_function(r"""() => Array.from(document.querySelectorAll('#chesscom-month option')).some(item =>
                       /^https:\/\/api\.chess\.com\/pub\/player\/[^/]+\/games\/\d{4}\/\d{2}$/.test(item.value)) ||
                       window.MyChess6Cloud?.archiveState === 'error'""", timeout=60_000)
-                    options = page.locator("#chesscom-month option").evaluate_all(
-                        r"items => items.map(item => item.value).filter(value => /^https:\/\/api\.chess\.com\/pub\/player\/[^/]+\/games\/\d{4}\/\d{2}$/.test(value))")
+                    archive_urls = page.locator("#chesscom-month option").evaluate_all(
+                        f"items => items.map(item => item.value).filter(value => {archive_pattern}.test(value))")
+                    options = archive_urls
                 options = [archive_url for archive_url in options
                            if int(archive_url.rstrip('/').split('/')[-2]) >= MIN_ARCHIVE_YEAR]
                 if not options:
-                    raise RuntimeError(f"Não encontrei arquivos públicos de {MIN_ARCHIVE_YEAR} em diante para este perfil.")
+                    status = page.locator("#chesscom-status").inner_text().strip()
+                    years = sorted({url.rstrip('/').split('/')[-2] for url in archive_urls})
+                    if archive_urls:
+                        detail = f"Anos disponíveis na API: {', '.join(years)}."
+                    else:
+                        detail = f"A API não forneceu arquivos mensais. Status do app: {status or 'sem mensagem'}."
+                    raise RuntimeError(
+                        f"Não encontrei arquivos públicos de {MIN_ARCHIVE_YEAR} em diante para este perfil. {detail}"
+                    )
 
                 latest_url = options[0]
                 print(f"Verificando arquivo mais recente: {latest_url}", flush=True)
