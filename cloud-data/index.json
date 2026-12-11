@@ -1,12 +1,12 @@
 {
   "format": "MyChess cloud library",
   "version": 2,
-  "revision": "93f08d86e209da55a76d76bcc658759dfb8822d948acdac88b46459631cdf703",
+  "revision": "96c2ede96dd53469677cce9dd30950297b6a149adb8d40bb10fde795deb675c6",
   "lastSeenGameUrl": "https://www.chess.com/game/live/187862075762",
   "backfillArchiveUrl": "https://api.chess.com/pub/player/gab0bu/games/2026/12",
   "backfillComplete": true,
-  "pendingInArchive": 7,
-  "gameCount": 470,
+  "pendingInArchive": 2,
+  "gameCount": 475,
   "shards": [
     {
       "path": "games-00.json",
@@ -16,9 +16,9 @@
     },
     {
       "path": "games-01.json",
-      "gameCount": 2,
-      "bytes": 631904,
-      "sha256": "9b9193c24db5d0796556458d5e0c5ace89bb833f2f910c1cafb5977adf691129"
+      "gameCount": 3,
+      "bytes": 755923,
+      "sha256": "645c90502d8c4fb449b4c30b5fadd32b3151c8eab427c7fd471213e2df42aaec"
     },
     {
       "path": "games-03.json",
@@ -268,9 +268,9 @@
     },
     {
       "path": "games-4.json",
-      "gameCount": 24,
-      "bytes": 3216148,
-      "sha256": "97a03c5c5ac72eb67f241e9cba19281d0bac34d740e942be0d275b0085e7f329"
+      "gameCount": 26,
+      "bytes": 3618887,
+      "sha256": "e3e5d274e7e6d83f0419ce2c62d8a6ed913ef4fce7e5ee9b8bdc2b56d2713f00"
     },
     {
       "path": "games-51.json",
@@ -376,9 +376,9 @@
     },
     {
       "path": "games-80.json",
-      "gameCount": 2,
-      "bytes": 112289,
-      "sha256": "074ad4951df82fa8d4b6fd263fa0f841596840edd06f59a34e72a86760eae4e7"
+      "gameCount": 3,
+      "bytes": 190195,
+      "sha256": "011f482fd44684fafa5e88e54d3d769da25a73c28a002c7109214f5a4b50f155"
     },
     {
       "path": "games-81.json",
@@ -430,9 +430,9 @@
     },
     {
       "path": "games-89.json",
-      "gameCount": 1,
-      "bytes": 119866,
-      "sha256": "94dd60d5363489f2b0973cbcd7b0b6637c86eef1960219e220610cfe181559d8"
+      "gameCount": 2,
+      "bytes": 351935,
+      "sha256": "f98ecac6ea81f96c65edb192cb8d7ad7c6f033b3cabeccbe0d4151fb162f0b5a"
     },
     {
       "path": "games-8a.json",
