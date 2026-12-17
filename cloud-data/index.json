@@ -1,12 +1,12 @@
 {
   "format": "MyChess cloud library",
   "version": 2,
-  "revision": "86dc508516e7141cd29eed068887f86877057b7a1019fdc741e0e25b8666526a",
+  "revision": "af6d3bbbf30d59197d69157a82e6c101e49035b09ef53a36e78e91bf33b789d4",
   "lastSeenGameUrl": "https://www.chess.com/game/live/187862075762",
   "backfillArchiveUrl": "",
   "backfillComplete": true,
   "pendingInArchive": 0,
-  "gameCount": 495,
+  "gameCount": 497,
   "shards": [
     {
       "path": "games-00.json",
@@ -268,9 +268,9 @@
     },
     {
       "path": "games-3.json",
-      "gameCount": 32,
-      "bytes": 4480891,
-      "sha256": "8003b116abd798dd699fbbf63ab96f1b37edd1ede2995e35beed979f05c341de"
+      "gameCount": 33,
+      "bytes": 4941846,
+      "sha256": "7d4abed2c39981027a3de24237adec504ff1b55e173bbb4bf919e24eb566c776"
     },
     {
       "path": "games-4.json",
@@ -784,9 +784,9 @@
     },
     {
       "path": "games-ea.json",
-      "gameCount": 2,
-      "bytes": 309232,
-      "sha256": "2cb309fa08bec85ea12f451fecd5530e43a781ddceb41190bace715416543e59"
+      "gameCount": 3,
+      "bytes": 767584,
+      "sha256": "2d1115544a3da9f6d4e06672c179189ccd258da1a4208c3dc6b04f754079dfcc"
     },
     {
       "path": "games-eb.json",
